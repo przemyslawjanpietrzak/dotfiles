@@ -34,7 +34,6 @@
               rust-analyzer
               trunk
               lld
-
             ];
             RUST_SRC_PATH = rustPlatform.rustLibSrc;
             shellHook = ''

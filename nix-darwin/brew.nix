@@ -10,7 +10,7 @@
     ];
     brews = [
       "opencode"
-      "sketchybar"
+      # "sketchybar"
       "mole"
     ];
     casks = [
@@ -31,7 +31,7 @@
       # fonts
       "font-fira-code-nerd-font"
       "font-hack-nerd-font"
-      "font-sketchybar-app-font"
+      # "font-sketchybar-app-font"
 
       # other
       "alt-tab"

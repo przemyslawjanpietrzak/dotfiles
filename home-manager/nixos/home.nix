@@ -8,6 +8,7 @@
     ".config/git/config".source = ../configs/git/config;
     ".config/git/ignore".source = ../configs/git/ignore;
     ".config/i3/config".source = ../configs/i3/config;
+    ".config/helix/config.toml".source = ../configs/helix/config.toml;
     ".config/lazygit/config.yml".source = ../configs/lazygit/config.yml;
     # ".config/lvim/config.lua".source = ../configs/lvim/config.lua;
     ".config/lsd".source = ../configs/lsd;

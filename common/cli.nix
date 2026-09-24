@@ -35,6 +35,7 @@
     imagemagick
 
     neovim
+    evil-helix
 
     # git
     git

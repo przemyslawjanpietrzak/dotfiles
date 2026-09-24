@@ -34,7 +34,6 @@
             ./home.nix
 
             ../common/cli.nix
-            # ../common/ide.nix
             ../common/node.nix
             ../common/python.nix
             ../common/shell.nix
@@ -66,7 +65,7 @@
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.users.przemyslawjanbeigert = {
-              home.stateVersion = "25.05";
+              home.stateVersion = "26.05";
             };
           }
         ];
