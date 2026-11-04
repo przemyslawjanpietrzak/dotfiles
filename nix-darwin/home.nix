@@ -14,6 +14,7 @@
     "Library/Application\ Support/jesseduffield/lazygit/config.yml".source =
       ../home-manager/configs/lazygit/config.yml;
     ".config/lsd".source = ../home-manager/configs/lsd;
+    ".config/helix/config.toml".source = ../home-manager/configs/helix/config.toml;
     ".config/ohmyposh/pk10-nord.toml".source = ../home-manager/configs/ohmyposh/p10k-nord.toml;
     ".config/sketchybar".source = ../home-manager/configs/sketchybar;
     ".config/ghostty".source = ../home-manager/configs/ghostty;

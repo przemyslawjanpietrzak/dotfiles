@@ -51,6 +51,6 @@
 
     lima
 
-    nixfmt-rfc-style
+    nixfmt
   ];
 }

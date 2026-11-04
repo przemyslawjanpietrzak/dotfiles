@@ -5,12 +5,9 @@
     enable = true;
     onActivation.autoUpdate = true;
     onActivation.upgrade = true;
-    taps = [
-      # "homebrew/cask"
-    ];
+    taps = [];
     brews = [
       "opencode"
-      # "sketchybar"
       "mole"
     ];
     casks = [
@@ -22,8 +19,9 @@
       "nikitabobko/tap/aerospace"
 
       # devtools
-      "webstorm"
-      "pycharm-ce"
+      # "webstorm"
+      # "pycharm-ce"
+      "jetbrains-toolbox"
       "zed"
       "ghostty"
       "obsidian"
@@ -48,7 +46,7 @@
 
       # network
       "openvpn-connect"
-      "tailscale"
+      "tailscale-app"
 
       # media
       "spotify"
