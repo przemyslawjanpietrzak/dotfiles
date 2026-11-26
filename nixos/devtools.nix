@@ -6,7 +6,7 @@
     stdenv.cc.cc.lib
   ];
 
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     packages = with pkgs; [
       brave
       ghostty

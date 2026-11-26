@@ -8,7 +8,7 @@
 
 {
   virtualisation.docker.enable = true;
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     extraGroups = [
       "networkmanager"
       "wheel"

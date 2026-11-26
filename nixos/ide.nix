@@ -6,7 +6,7 @@
 }:
 
 {
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     packages = with pkgs; [
       jetbrains.pycharm-community-src
       jetbrains.idea-community-src

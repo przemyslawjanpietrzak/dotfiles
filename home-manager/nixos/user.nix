@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  home.username = "nixosdevbox";
-  home.homeDirectory = "/home/nixosdevbox";
+  home.username = "nixos";
+  home.homeDirectory = "/home/nixos";
   home.stateVersion = "25.05";
 }

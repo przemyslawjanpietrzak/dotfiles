@@ -2,7 +2,7 @@
 
 {
 
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     packages = with pkgs; [
       rofi
       feh

@@ -1,7 +1,7 @@
 { environment, pkgs, ... }:
 
 {
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMLUu9ENqleZLYqwC8OpfLfNaHocfGExo/C6TTDerXbq przemyslaw.jan.beigert@gmail.com"
     ];

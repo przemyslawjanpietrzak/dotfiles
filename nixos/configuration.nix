@@ -56,7 +56,7 @@
     pulse.enable = true;
   };
 
-  users.users.nixosdevbox = {
+  users.users.nixos= {
     isNormalUser = true;
     description = "nixos-devbox";
   };
